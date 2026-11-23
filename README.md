@@ -148,14 +148,14 @@ Variables de entorno (ver `.env.example`):
 ## Tests / CI
 
 ```bash
-pip install pytest
+pip install -r requirements.txt pytest
 pytest tests/ -v
 ```
 
-CI — GitHub Actions (`.github/workflows/ci.yml`) sobre Python 3.12 con `uv`, disparado en push/PR a `main`/`master`:
+CI — GitHub Actions (`.github/workflows/ci.yml`) sobre Python 3.11 con `uv`, disparado en push/PR a `main`/`master`:
 
 - **lint** — `ruff check .`.
-- **test** — `pytest -q`.
+- **test** — `pytest -q` tras instalar `requirements.txt`.
 
 ## Roadmap
 
